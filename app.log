@@ -1,0 +1,16 @@
+2026-01-30 17:10:25,626 INFO com.example.SpringDemo12ValidationLoggingApplication [restartedMain] Starting SpringDemo12ValidationLoggingApplication using Java 21.0.8 with PID 7076 (D:\BK_fullstack\SpringDemo12_Validation_Logging\target\classes started by quynh in D:\BK_fullstack\SpringDemo12_Validation_Logging)
+2026-01-30 17:10:25,629 INFO com.example.SpringDemo12ValidationLoggingApplication [restartedMain] No active profile set, falling back to 1 default profile: "default"
+2026-01-30 17:10:25,685 INFO org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor [restartedMain] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-30 17:10:25,685 INFO org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor [restartedMain] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-30 17:10:26,322 INFO org.springframework.boot.tomcat.TomcatWebServer [restartedMain] Tomcat initialized with port 8080 (http)
+2026-01-30 17:10:26,334 INFO org.apache.catalina.core.StandardService [restartedMain] Starting service [Tomcat]
+2026-01-30 17:10:26,334 INFO org.apache.catalina.core.StandardEngine [restartedMain] Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-30 17:10:26,363 INFO org.springframework.boot.web.context.servlet.WebApplicationContextInitializer [restartedMain] Root WebApplicationContext: initialization completed in 677 ms
+2026-01-30 17:10:26,705 INFO org.springframework.boot.tomcat.TomcatWebServer [restartedMain] Tomcat started on port 8080 (http) with context path '/'
+2026-01-30 17:10:26,709 INFO com.example.SpringDemo12ValidationLoggingApplication [restartedMain] Started SpringDemo12ValidationLoggingApplication in 1.599 seconds (process running for 2.24)
+2026-01-30 17:14:13,461 INFO org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [http-nio-8080-exec-2] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-30 17:14:13,462 INFO org.springframework.web.servlet.DispatcherServlet [http-nio-8080-exec-2] Initializing Servlet 'dispatcherServlet'
+2026-01-30 17:14:13,462 INFO org.springframework.web.servlet.DispatcherServlet [http-nio-8080-exec-2] Completed initialization in 0 ms
+2026-01-30 17:14:13,605 INFO com.example.controller.AccountController [http-nio-8080-exec-2] Create new account , username = Quynh
+2026-01-30 17:14:49,937 INFO org.springframework.boot.tomcat.GracefulShutdown [SpringApplicationShutdownHook] Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-30 17:14:49,941 INFO org.springframework.boot.tomcat.GracefulShutdown [tomcat-shutdown] Graceful shutdown complete
